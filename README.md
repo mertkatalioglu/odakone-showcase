@@ -118,7 +118,7 @@ flowchart TB
 | 2b | Pazaryeri entegrasyonu (Trendyol) ve otomatik sipariş/stok senkronizasyonu | Tamamlandı |
 | 2c | Yönetim panelinin ilk sürümü: özet, siparişler, stok, kanallar | Tamamlandı |
 | 3a | Nebim V3 benzeri ERP: katalog ve stok hareketlerinin ERP'den alınması (SQL Server, T-SQL) | Tamamlandı |
-| 3b | Online satışların ERP'ye yazılması, panelde ERP ekranı | Sırada |
+| 3b | Online satışların ERP'ye yazılması, panelde ERP ekranı | Tamamlandı |
 | 4 | Kargo entegrasyonları, webhook'lar, mesaj kuyruğu | Planlandı |
 | 5 | Yönetim panelinin tamamlanması: ürün, depo ve kullanıcı yönetimi, raporlar | Planlandı |
 | 6 | Depo mobil uygulaması (Expo) | Planlandı |

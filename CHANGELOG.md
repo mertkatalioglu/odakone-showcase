@@ -4,6 +4,14 @@ Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izle
 
 ## [0.3.0] - Geliştiriliyor - Faz 3: ERP entegrasyonu
 
+### Eklenenler: Online siparişlerin ERP'ye yazılması ve ERP ekranı (Faz 3b)
+- Kargolanan online siparişler fatura ve muhasebe için otomatik olarak ERP'ye satış siparişi olarak yazılır
+- Her sipariş ERP'de tam olarak bir kez bulunur; bağlantı kopsa veya sistem yeniden başlasa bile kopya oluşmaz
+- ERP'nin reddettiği bir sipariş (ör. ERP'de olmayan ürün) diğerlerini durdurmaz, raporlanır
+- Sipariş detayında ERP sipariş numarası görünür
+- Panelde ERP ekranı: bağlantıyı test etme, ERP depolarını eşleştirme, katalog/stok/sipariş senkronizasyonu ve geçmişi
+- Stok ekranında fazla satış durumundaki ürünler işaretlenir
+
 ### Eklenenler: Nebim V3 benzeri ERP entegrasyonu (Faz 3a)
 - SQL Server üzerinde çalışan ERP'ye bağlantı; bağlantı bilgisi kaydedilmeden önce doğrulanır ve şifreli saklanır
 - ERP depolarını OdakOne depolarıyla eşleştirme (merkez depo, mağazalar)
