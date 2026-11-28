@@ -4,6 +4,14 @@ Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izle
 
 ## [0.2.0] - Geliştiriliyor - Faz 2: Siparişler ve pazaryeri entegrasyonu
 
+### Eklenenler: Yönetim paneli (Faz 2c)
+- Web paneli: özet, siparişler, stok ve satış kanalları ekranları
+- Özet ekranı: bugünkü siparişler, bekleyen işler ve kritik stok tek bakışta
+- Sipariş detayı: ürünler, teslimat bilgisi, zaman çizelgesi; duruma ve yetkiye göre değişen aksiyon butonları
+- Kanallar ekranından Trendyol'u bağlama, "şimdi senkronize et" ve senkronizasyon geçmişi
+- Listeler kendiliğinden yenilenir; pazaryerinden gelen siparişler sayfa yenilenmeden görünür
+- Güvenli tarayıcı oturumu: uzun ömürlü oturum anahtarı JavaScript'in erişemediği bir çerezde tutulur
+
 ### Eklenenler: Trendyol entegrasyonu (Faz 2b)
 - Trendyol mağazasını satıcı numarası ve API anahtarlarıyla bağlama; anahtarlar kaydedilmeden önce doğrulanır
 - API anahtarları şifreli saklanır ve hiçbir ekranda geri gösterilmez

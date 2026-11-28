@@ -59,7 +59,7 @@ flowchart LR
 | Backend | .NET 10, ASP.NET Core Web API |
 | Veritabanı | PostgreSQL (ana), SQL Server (ERP entegrasyonu) |
 | Kimlik ve yetki | JWT, rotating refresh token, yetki tabanlı erişim |
-| Yönetim paneli | Next.js, TypeScript *(planlanan)* |
+| Yönetim paneli | Next.js, React, TypeScript, TanStack Query, Tailwind CSS |
 | Mobil | React Native / Expo *(planlanan)* |
 | Altyapı | Docker, GitHub Actions CI/CD, Linux ve Windows Server/IIS |
 | Gözlemlenebilirlik | Serilog, Seq, health check |
@@ -116,9 +116,10 @@ flowchart TB
 | 1 | Temel: çok kiracılı yapı, kimlik doğrulama, katalog, stok defteri, CI | Tamamlandı |
 | 2a | Siparişler: satış kanalları, sipariş durumları, stok rezervasyonu | Tamamlandı |
 | 2b | Pazaryeri entegrasyonu (Trendyol) ve otomatik sipariş/stok senkronizasyonu | Tamamlandı |
+| 2c | Yönetim panelinin ilk sürümü: özet, siparişler, stok, kanallar | Tamamlandı |
 | 3 | ERP entegrasyonu (SQL Server, T-SQL) ve zamanlanmış senkronizasyon | Planlandı |
 | 4 | Kargo entegrasyonları, webhook'lar, mesaj kuyruğu | Planlandı |
-| 5 | Yönetim paneli (Next.js) | Planlandı |
+| 5 | Yönetim panelinin tamamlanması: ürün, depo ve kullanıcı yönetimi, raporlar | Planlandı |
 | 6 | Depo mobil uygulaması (Expo) | Planlandı |
 | 7 | Akıllı asistan, canlıya alma (Docker/Linux ve IIS/Windows Server) | Planlandı |
 
