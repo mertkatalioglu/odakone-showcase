@@ -115,7 +115,7 @@ flowchart TB
 |---|---|---|
 | 1 | Temel: çok kiracılı yapı, kimlik doğrulama, katalog, stok defteri, CI | Tamamlandı |
 | 2a | Siparişler: satış kanalları, sipariş durumları, stok rezervasyonu | Tamamlandı |
-| 2b | Pazaryeri entegrasyonu (Trendyol) ve otomatik sipariş/stok senkronizasyonu | Sırada |
+| 2b | Pazaryeri entegrasyonu (Trendyol) ve otomatik sipariş/stok senkronizasyonu | Tamamlandı |
 | 3 | ERP entegrasyonu (SQL Server, T-SQL) ve zamanlanmış senkronizasyon | Planlandı |
 | 4 | Kargo entegrasyonları, webhook'lar, mesaj kuyruğu | Planlandı |
 | 5 | Yönetim paneli (Next.js) | Planlandı |

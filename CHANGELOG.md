@@ -2,9 +2,20 @@
 
 Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izler.
 
-## [0.2.0] - Geliştiriliyor - Faz 2a: Siparişler
+## [0.2.0] - Geliştiriliyor - Faz 2: Siparişler ve pazaryeri entegrasyonu
 
-### Eklenenler
+### Eklenenler: Trendyol entegrasyonu (Faz 2b)
+- Trendyol mağazasını satıcı numarası ve API anahtarlarıyla bağlama; anahtarlar kaydedilmeden önce doğrulanır
+- API anahtarları şifreli saklanır ve hiçbir ekranda geri gösterilmez
+- Siparişler birkaç dakikada bir otomatik içe aktarılır, istenirse "şimdi senkronize et" ile anında
+- Trendyol'da iptal edilen sipariş OdakOne'da da iptal edilir, ayrılan stok serbest kalır
+- Satılabilir stok (rafta olan eksi siparişlere ayrılan) Trendyol'a otomatik gönderilir; yalnızca değişenler
+- Tanınmayan ürün içeren sipariş diğerlerini engellemez; ürün eklenince kendiliğinden içe aktarılır
+- Senkronizasyon geçmişi: ne geldi, ne gitti, ne hata verdi
+- Trendyol erişilemezse otomatik yeniden deneme; birden fazla sunucuda aynı kanal iki kez işlenmez
+- Gerçek hesap olmadan deneme ve demo için Trendyol simülatörü
+
+### Eklenenler: Siparişler (Faz 2a)
 - Satış kanalları: Trendyol, Hepsiburada, web sitesi, mağaza (OdakPOS) ve elle girilen siparişler
 - Kanal bazında varsayılan depo
 - Sipariş oluşturma; aynı kanal siparişi iki kez gelirse kopya oluşmaz
