@@ -2,6 +2,18 @@
 
 Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izler.
 
+## [0.3.0] - Geliştiriliyor - Faz 3: ERP entegrasyonu
+
+### Eklenenler: Nebim V3 benzeri ERP entegrasyonu (Faz 3a)
+- SQL Server üzerinde çalışan ERP'ye bağlantı; bağlantı bilgisi kaydedilmeden önce doğrulanır ve şifreli saklanır
+- ERP depolarını OdakOne depolarıyla eşleştirme (merkez depo, mağazalar)
+- Ürün kartları, varyantlar, barkodlar ve fiyatlar ERP'den otomatik alınır; yalnızca değişenler
+- Mağaza satışları, mal kabulleri ve sayımlar ERP'den stok hareketi olarak gelir; her hareket tam olarak bir kez işlenir
+- OdakOne'ın ERP'ye yazdığı satışlar geri okunmaz, stok iki kez düşmez
+- Mağazada satılan ürün online siparişe ayrılmışsa sistem durmaz, "fazla satış" uyarısı olarak işaretler
+- ERP ve pazaryerleri aynı turda senkronize edilir: mağazadaki satış birkaç dakika içinde Trendyol stoğuna yansır
+- Geliştirme ve demo için Nebim V3 benzeri ERP simülatörü (stored procedure'ler, örnek veri, mağaza hareketleri)
+
 ## [0.2.0] - Geliştiriliyor - Faz 2: Siparişler ve pazaryeri entegrasyonu
 
 ### Eklenenler: Yönetim paneli (Faz 2c)

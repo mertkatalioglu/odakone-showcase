@@ -57,7 +57,7 @@ flowchart LR
 | Alan | Teknoloji |
 |---|---|
 | Backend | .NET 10, ASP.NET Core Web API |
-| Veritabanı | PostgreSQL (ana), SQL Server (ERP entegrasyonu) |
+| Veritabanı | PostgreSQL (ana), SQL Server (ERP entegrasyonu: T-SQL, stored procedure) |
 | Kimlik ve yetki | JWT, rotating refresh token, yetki tabanlı erişim |
 | Yönetim paneli | Next.js, React, TypeScript, TanStack Query, Tailwind CSS |
 | Mobil | React Native / Expo *(planlanan)* |
@@ -117,7 +117,8 @@ flowchart TB
 | 2a | Siparişler: satış kanalları, sipariş durumları, stok rezervasyonu | Tamamlandı |
 | 2b | Pazaryeri entegrasyonu (Trendyol) ve otomatik sipariş/stok senkronizasyonu | Tamamlandı |
 | 2c | Yönetim panelinin ilk sürümü: özet, siparişler, stok, kanallar | Tamamlandı |
-| 3 | ERP entegrasyonu (SQL Server, T-SQL) ve zamanlanmış senkronizasyon | Planlandı |
+| 3a | Nebim V3 benzeri ERP: katalog ve stok hareketlerinin ERP'den alınması (SQL Server, T-SQL) | Tamamlandı |
+| 3b | Online satışların ERP'ye yazılması, panelde ERP ekranı | Sırada |
 | 4 | Kargo entegrasyonları, webhook'lar, mesaj kuyruğu | Planlandı |
 | 5 | Yönetim panelinin tamamlanması: ürün, depo ve kullanıcı yönetimi, raporlar | Planlandı |
 | 6 | Depo mobil uygulaması (Expo) | Planlandı |
