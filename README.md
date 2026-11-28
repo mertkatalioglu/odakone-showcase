@@ -61,6 +61,7 @@ flowchart LR
 | Kimlik ve yetki | JWT, rotating refresh token, yetki tabanlı erişim |
 | Yönetim paneli | Next.js, React, TypeScript, TanStack Query, Tailwind CSS |
 | Mobil | React Native / Expo *(planlanan)* |
+| Mesajlaşma | RabbitMQ, transactional outbox, webhook'lar |
 | Altyapı | Docker, GitHub Actions CI/CD, Linux ve Windows Server/IIS |
 | Gözlemlenebilirlik | Serilog, Seq, health check |
 | Test | xUnit, Testcontainers ile gerçek veritabanına karşı entegrasyon testleri |
@@ -119,7 +120,8 @@ flowchart TB
 | 2c | Yönetim panelinin ilk sürümü: özet, siparişler, stok, kanallar | Tamamlandı |
 | 3a | Nebim V3 benzeri ERP: katalog ve stok hareketlerinin ERP'den alınması (SQL Server, T-SQL) | Tamamlandı |
 | 3b | Online satışların ERP'ye yazılması, panelde ERP ekranı | Tamamlandı |
-| 4 | Kargo entegrasyonları, webhook'lar, mesaj kuyruğu | Planlandı |
+| 4a | Olay tabanlı anlık senkronizasyon: mesaj kuyruğu (RabbitMQ), transactional outbox, webhook'lar | Tamamlandı |
+| 4b | Kargo entegrasyonu: etiket, takip numarası, takip numarasının pazaryerine bildirilmesi | Sırada |
 | 5 | Yönetim panelinin tamamlanması: ürün, depo ve kullanıcı yönetimi, raporlar | Planlandı |
 | 6 | Depo mobil uygulaması (Expo) | Planlandı |
 | 7 | Akıllı asistan, canlıya alma (Docker/Linux ve IIS/Windows Server) | Planlandı |

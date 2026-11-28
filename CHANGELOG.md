@@ -2,6 +2,17 @@
 
 Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izler.
 
+## [0.4.0] - Geliştiriliyor - Faz 4: Olay tabanlı altyapı ve kargo
+
+### Eklenenler: Anlık senkronizasyon (Faz 4a)
+- Stok değiştiği anda pazaryerlerine gönderilir; birkaç dakika beklemek gerekmez
+- Kargolanan sipariş anında ERP'ye yazılır
+- Pazaryeri webhook'ları desteklenir: yeni sipariş haber verildiği anda içe aktarılır
+- Webhook'lar gizli anahtarla doğrulanır; içeriğine güvenilmez, veri her zaman pazaryeri API'sinden okunur
+- Mesaj kuyruğu (RabbitMQ): her iş kendi kuyruğunda, hata veren mesajlar kaybolmaz, incelenmek üzere ayrılır
+- Değişiklik ve bildirim aynı anda kaydedilir: hiçbir değişiklik bildirimsiz kalmaz, hiçbir bildirim hayali olmaz
+- Zamanlanmış tam senkronizasyon güvenlik ağı olarak çalışmaya devam eder
+
 ## [0.3.0] - Geliştiriliyor - Faz 3: ERP entegrasyonu
 
 ### Eklenenler: Online siparişlerin ERP'ye yazılması ve ERP ekranı (Faz 3b)
