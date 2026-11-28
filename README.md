@@ -1,9 +1,12 @@
-# OmniStock
+# OdakOne
 
 **Çok kanallı satış yapan perakendeciler için tek merkezden sipariş ve stok yönetimi.**
 
 Trendyol, Hepsiburada, kendi web siten ve mağazan: hepsinin siparişi tek ekranda,
 stoğu tek yerden, kargosu otomatik.
+
+OdakOne, **Odak** ürün ailesinin bir parçasıdır. Mağaza içi satış tarafında aynı ailenin
+**OdakPOS** ürünüyle birlikte çalışacak şekilde tasarlanır.
 
 > Ürün geliştirme aşamasında. İlerleme için [Sürüm notları](CHANGELOG.md) dosyasına bakabilirsin.
 
@@ -21,14 +24,15 @@ Birden fazla kanalda satış yapan bir işletmenin her gün yaşadıkları:
 - **Görünmeyen veri:** "Hangi ürün kâr ettiriyor, hangisi rafta bekliyor?" sorusunun cevabı üç ayrı
   dosyaya dağılmış.
 
-## OmniStock ne yapıyor?
+## OdakOne ne yapıyor?
 
 ```mermaid
 flowchart LR
     TY[Trendyol] <--> OS
     HB[Hepsiburada] <--> OS
     WEB[Kendi web sitesi] <--> OS
-    OS((OmniStock<br/>tek stok<br/>tek sipariş listesi))
+    POS[Mağaza / OdakPOS] <--> OS
+    OS((OdakOne<br/>tek stok<br/>tek sipariş listesi))
     OS <--> KRG[Kargo firmaları]
     OS <--> DEPO[Depo mobil uygulaması]
     OS <--> ERP[ERP / Nebim / muhasebe]
@@ -91,7 +95,7 @@ flowchart TB
         Panel[Yönetim paneli]
         Mobile[Depo mobil uygulaması]
     end
-    subgraph Core[OmniStock API]
+    subgraph Core[OdakOne API]
         Api[HTTP katmanı<br/>yetki, doğrulama, hata yönetimi]
         App[Uygulama katmanı<br/>kullanım senaryoları]
         Domain[Domain<br/>iş kuralları]
@@ -121,7 +125,7 @@ flowchart TB
 
 ## Kaynak kod
 
-OmniStock ticari bir üründür ve kaynak kodu **private** bir repoda tutulur.
+OdakOne ticari bir üründür ve kaynak kodu **private** bir repoda tutulur.
 
 İşe alım sürecindeysen ve kodu incelemek istiyorsan bana GitHub üzerinden ulaşabilirsin; sana
 salt okuma erişimi tanımlarım. Ürünle ya da iş birliğiyle ilgileniyorsan yine aynı yoldan iletişime
