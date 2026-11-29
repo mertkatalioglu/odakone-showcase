@@ -4,6 +4,15 @@ Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izle
 
 ## [0.4.0] - Geliştiriliyor - Faz 4: Olay tabanlı altyapı ve kargo
 
+### Eklenenler: Kargo entegrasyonu (Faz 4b)
+- Kargo hesabı tanımlama; bilgiler şifreli saklanır
+- Siparişten tek tıkla kargo etiketi: takip numarası alınır, sipariş kargoya verilir, stok düşer
+- Termal etiket yazıcılar için ZPL etiket (Türkçe karakter desteği ve takip numarası barkodu)
+- Aynı sipariş için ikinci kez etiket istenirse yeni gönderi açılmaz; çift tıklama çift masraf çıkarmaz
+- Gönderiler otomatik takip edilir; teslim edilen sipariş kendiliğinden "Teslim edildi" olur
+- Trendyol siparişlerinde takip numarası Trendyol'a otomatik bildirilir
+- Geliştirme ve demo için kargo simülatörü (Yurtiçi, Aras, MNG entegrasyonları sırada)
+
 ### Eklenenler: Anlık senkronizasyon (Faz 4a)
 - Stok değiştiği anda pazaryerlerine gönderilir; birkaç dakika beklemek gerekmez
 - Kargolanan sipariş anında ERP'ye yazılır
