@@ -60,7 +60,7 @@ flowchart LR
 | Veritabanı | PostgreSQL (ana), SQL Server (ERP entegrasyonu: T-SQL, stored procedure) |
 | Kimlik ve yetki | JWT, rotating refresh token, yetki tabanlı erişim |
 | Yönetim paneli | Next.js, React, TypeScript, TanStack Query, Tailwind CSS |
-| Mobil | React Native / Expo *(planlanan)* |
+| Mobil | React Native / Expo (depo uygulaması) |
 | Mesajlaşma | RabbitMQ, transactional outbox, webhook'lar |
 | Altyapı | Docker, GitHub Actions CI/CD, Linux ve Windows Server/IIS |
 | Gözlemlenebilirlik | Serilog, Seq, health check |
@@ -124,7 +124,7 @@ flowchart TB
 | 4b | Kargo entegrasyonu: etiket, takip numarası, takip numarasının pazaryerine bildirilmesi | Tamamlandı |
 | 5a | Yönetim paneli: ürün, depo ve ekip yönetimi, panelden stok girişi | Tamamlandı |
 | 5b | Raporlar, fazla satış ve hatalı mesaj ekranları | Tamamlandı |
-| 6 | Depo mobil uygulaması (Expo) | Planlandı |
+| 6 | Depo mobil uygulaması (Expo): barkodla toplama, stok sorgu, mal kabul | Tamamlandı |
 | 7 | Akıllı asistan, canlıya alma (Docker/Linux ve IIS/Windows Server) | Planlandı |
 
 ---

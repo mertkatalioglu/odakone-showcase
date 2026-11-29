@@ -2,6 +2,21 @@
 
 Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izler.
 
+## [0.6.0] - Geliştiriliyor - Faz 6: Depo mobil uygulaması
+
+### Eklenenler
+- Depo personeli için telefon uygulaması (Android ve iOS, Expo ile)
+- Barkodla sipariş toplama: her ürün okutulur, yanlış ürün anında uyarı ve titreşimle reddedilir
+- Hem telefon kamerası hem de el terminalleri ve Bluetooth barkod okuyucular desteklenir
+- Toplama kuyruğu: yarım kalan siparişler önce, sonra en eski sipariş önce
+- Toplamaya başlayınca sipariş panelde "Toplanıyor" görünür; aynı siparişi iki kişi almaz
+- Telefon kilitlense ya da bağlantı kopsa bile toplanan ürünler kaybolmaz
+- Toplama bitince tek dokunuşla paketleme ve kargo etiketi oluşturma
+- Barkodla stok sorgulama: ürün hangi depoda kaç adet, ne kadarı siparişe ayrılmış
+- Mal kabul: irsaliye numarasıyla ürün okutarak stok girişi; aynı ürünü tekrar okutmak adedi artırır
+- Cihaz çalıştığı depoyu hatırlar
+- Oturum bilgisi telefonun güvenli kasasında saklanır; çıkış yapınca sunucuda da kapanır
+
 ## [0.5.0] - Geliştiriliyor - Faz 5: Yönetim panelinin tamamlanması
 
 ### Eklenenler: Raporlar, fazla satış ve hatalı mesajlar (Faz 5b)
