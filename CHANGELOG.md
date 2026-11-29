@@ -2,6 +2,20 @@
 
 Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izler.
 
+## [0.5.0] - Geliştiriliyor - Faz 5: Yönetim panelinin tamamlanması
+
+### Eklenenler: Ürün, depo ve ekip yönetimi (Faz 5a)
+- Ürünler ekranı: arama (ad, marka, SKU, barkod), pasif ürünleri gösterme
+- Panelden ürün ekleme: renk ve beden varyantları, SKU, barkod ve fiyat tek formda
+- Ürün detayı: bilgileri düzenleme, varyant ekleme ve düzenleme, varyantı ya da ürünü pasifleştirme ve geri alma
+- Panelden stok girişi: mal kabul, iade, çıkış ve sayım düzeltmesi; belge numarası ve notla
+- Ürün sayfasında depo bazında stok ve son stok hareketleri
+- Depolar ekranı: depo ekleme, yeniden adlandırma, pasifleştirme; satış kanalının ya da ERP'nin kullandığı depo yanlışlıkla kapatılamaz
+- Stok ekranında depo filtresi
+- Ekip ekranı: kişi ekleme, rol değiştirme, pasifleştirme
+- Pasifleştirilen kişi giriş yapamaz ve açık oturumları kapanır
+- Hesap sahibi korunur: rolü değiştirilemez, hesabı kapatılamaz; kimse kendi hesabını kilitleyemez
+
 ## [0.4.0] - Geliştiriliyor - Faz 4: Olay tabanlı altyapı ve kargo
 
 ### Eklenenler: Kargo entegrasyonu (Faz 4b)

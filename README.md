@@ -122,7 +122,8 @@ flowchart TB
 | 3b | Online satışların ERP'ye yazılması, panelde ERP ekranı | Tamamlandı |
 | 4a | Olay tabanlı anlık senkronizasyon: mesaj kuyruğu (RabbitMQ), transactional outbox, webhook'lar | Tamamlandı |
 | 4b | Kargo entegrasyonu: etiket, takip numarası, takip numarasının pazaryerine bildirilmesi | Tamamlandı |
-| 5 | Yönetim panelinin tamamlanması: ürün, depo ve kullanıcı yönetimi, raporlar | Planlandı |
+| 5a | Yönetim paneli: ürün, depo ve ekip yönetimi, panelden stok girişi | Tamamlandı |
+| 5b | Raporlar, fazla satış ve hatalı mesaj ekranları | Planlandı |
 | 6 | Depo mobil uygulaması (Expo) | Planlandı |
 | 7 | Akıllı asistan, canlıya alma (Docker/Linux ve IIS/Windows Server) | Planlandı |
 
