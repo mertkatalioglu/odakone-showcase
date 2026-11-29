@@ -4,6 +4,21 @@ Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izle
 
 ## [0.5.0] - Geliştiriliyor - Faz 5: Yönetim panelinin tamamlanması
 
+### Eklenenler: Raporlar, fazla satış ve hatalı mesajlar (Faz 5b)
+- Satış raporu: ciro, sipariş sayısı, ortalama sepet, ortalama kargoya verme süresi, iptaller
+- Günlük ciro grafiği (satış olmayan günler dahil) ve tablo görünümü; hazır dönemler ya da istenen tarih aralığı
+- Kanallara göre satış ve en çok satan ürünler
+- Rafta bekleyen stok: belirli bir süredir satmayan ürünler ve bağladığı değer; yeni gelen ürünler hariç
+- Günler Türkiye saatine göre sayılır: gece yarısından sonra verilen sipariş doğru güne yazılır
+- Fazla satış ekranı: rafta olmayan ama siparişe söz verilen ürünler ve bekleyen siparişler, en yeniden eskiye
+- Hatalı mesajlar ekranı: tamamlanamayan entegrasyon işleri, hatanın sebebiyle birlikte
+- Sebep giderilince tek tıkla yeniden gönderme (yalnızca başarısız olan iş tekrar çalışır) ya da kapatma
+- Menüde dikkat isteyen işler için sayı rozetleri
+- Ciro rakamlarını yalnızca yetkili roller görür
+
+### Düzeltilenler
+- Sürekli hata veren bir entegrasyon işi, yeni mesaj kuyruğu sürümlerinde (RabbitMQ 4.3+) sonsuza kadar yeniden deneniyordu; artık birkaç denemeden sonra hatalı mesajlara ayrılıyor
+
 ### Eklenenler: Ürün, depo ve ekip yönetimi (Faz 5a)
 - Ürünler ekranı: arama (ad, marka, SKU, barkod), pasif ürünleri gösterme
 - Panelden ürün ekleme: renk ve beden varyantları, SKU, barkod ve fiyat tek formda

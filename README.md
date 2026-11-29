@@ -123,7 +123,7 @@ flowchart TB
 | 4a | Olay tabanlı anlık senkronizasyon: mesaj kuyruğu (RabbitMQ), transactional outbox, webhook'lar | Tamamlandı |
 | 4b | Kargo entegrasyonu: etiket, takip numarası, takip numarasının pazaryerine bildirilmesi | Tamamlandı |
 | 5a | Yönetim paneli: ürün, depo ve ekip yönetimi, panelden stok girişi | Tamamlandı |
-| 5b | Raporlar, fazla satış ve hatalı mesaj ekranları | Planlandı |
+| 5b | Raporlar, fazla satış ve hatalı mesaj ekranları | Tamamlandı |
 | 6 | Depo mobil uygulaması (Expo) | Planlandı |
 | 7 | Akıllı asistan, canlıya alma (Docker/Linux ve IIS/Windows Server) | Planlandı |
 
